@@ -1,0 +1,16 @@
+a=int(input("a:"))
+b=int(input("b:"))
+#t=a
+#a=b
+#b=t
+#a=a+b
+#b=a-b
+#a=a-b
+#a=a*b
+#b=a//b
+#a=a//b
+a=a^b
+b=a^b
+a=a^b
+print("a=",a)
+print("b=",b)
